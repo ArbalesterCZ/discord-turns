@@ -167,7 +167,7 @@ static void game_format(char *usr, const size_t usr_len, char *txt, const size_t
     const int day = days % 7;
 
     snprintf(usr, usr_len, "Month %d┃Week %d┃Day %d", month + 1, week + 1, day + 1);
-    strncpy(txt, (day == 1 && week == 1) ? ":new_moon::waxing_crescent_moon::first_quarter_moon::waxing_gibbous_moon::full_moon::waning_gibbous_moon::last_quarter_moon::waning_crescent_moon::new_moon:" : ":sunny:", txt_len - 1);
+    snprintf(txt, txt_len, "%s", !day && !week ? ":new_moon::waxing_crescent_moon::first_quarter_moon::waxing_gibbous_moon::full_moon::waning_gibbous_moon::last_quarter_moon::waning_crescent_moon::new_moon:" : ":sunny:");
 }
 
 
