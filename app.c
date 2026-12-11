@@ -160,7 +160,7 @@ static void handle_truncate(FILE *file, const char *filename)
     }
 }
 
-static void game_format(char *usr, char *txt, const size_t usr_len, const size_t txt_len, const int days)
+static void game_format(char *usr, const size_t usr_len, char *txt, const size_t txt_len, const int days)
 {
     const int month = days / 28;
     const int week = (days % 28) / 7;
